@@ -613,7 +613,6 @@ to galvanise (sacrificial layer on top via dipping)
 
 --------
 https://www.evetech.co.za/msi-modern-a14-ai-f2hmg-ryzen-5-16gb-512gb/laptops-for-sale/42270
-https://www.evetech.co.za/asus-vivobook-x1504vap-intel-core-5-120u-laptop/laptops-for-sale/44826
 https://www.evetech.co.za/dell-pro-15-essential-pv15250-core-i5-1334u-16gb-512gb-120hz-1yr-41whr/laptops-for-sale/44219
 https://www.evetech.co.za/lenovo-ideapad-5-2-in-1-14ahp11-16gb-512gb/laptops-for-sale/45237
 https://www.evetech.co.za/hp-omnibook-3-16-bu0005ni-16gb-512gb/laptops-for-sale/44706
