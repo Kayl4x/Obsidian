@@ -618,6 +618,4 @@ https://www.evetech.co.za/lenovo-ideapad-5-2-in-1-14ahp11-16gb-512gb/laptops-for
 
 https://www.evetech.co.za/asus-expertbook-p1-p1503cva-16gb-512gb/laptops-for-sale/43000
 
-######### https://www.evetech.co.za/hp-probook-460-g11-24gb-512gb/laptops-for-sale/38140
-
 https://www.evetech.co.za/lenovo-ideapad-slim-5-16ahp10-16gb-1tb/laptops-for-sale/42144
