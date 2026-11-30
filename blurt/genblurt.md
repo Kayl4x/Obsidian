@@ -618,4 +618,5 @@ https://www.evetech.co.za/dell-pro-15-essential-pv15250-core-i5-1334u-16gb-512gb
 https://www.evetech.co.za/lenovo-ideapad-5-2-in-1-14ahp11-16gb-512gb/laptops-for-sale/45237
 https://www.evetech.co.za/hp-omnibook-3-16-bu0005ni-16gb-512gb/laptops-for-sale/44706
 https://www.evetech.co.za/asus-expertbook-p1-p1503cva-16gb-512gb/laptops-for-sale/43000
-# https://www.evetech.co.za/hp-probook-460-g11-24gb-512gb/laptops-for-sale/38140
+######### https://www.evetech.co.za/hp-probook-460-g11-24gb-512gb/laptops-for-sale/38140
+https://www.evetech.co.za/lenovo-ideapad-slim-5-16ahp10-16gb-1tb/laptops-for-sale/42144
