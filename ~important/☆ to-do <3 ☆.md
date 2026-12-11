@@ -16,6 +16,7 @@
 3) [ ] learn and play 5 blade and bath songs
 4) [ ] create a logical argument for atheism
 5) [ ] research Wittgenstein
+6) [ ] finish lastwave translation
 
 ### short-term
 - [x] Wash bag ✅ 2026-10-11
