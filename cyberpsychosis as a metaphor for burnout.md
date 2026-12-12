@@ -1,0 +1,1 @@
+cyberpsychosis shares many of its symptoms, e.g. trembling hands, mood swings, difficulty concentrating, and irritability to name a few, with burnout. stress is a common cause of burnout and cyberpsychosis alike. for example, many cyberpsychoes go cyberpsycho due to extreme cognitive load due to 
