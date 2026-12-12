@@ -16,12 +16,12 @@
 3) [ ] learn and play 5 blade and bath songs
 4) [ ] create a logical argument for atheism
 5) [ ] research Wittgenstein
-6) [ ] finish lastwave translation
+6) [x] finish lastwave translation
 
 ### short-term
 - [x] Wash bag ✅ 2026-10-11
 - [x] Bookmark ✅ 2026-10-11
-- [ ] Edit Photos
+- [x] Edit Photos
 - [ ] Make photobook
 # <mark style="background: #FFB8EBA6;">Studying</mark>
 ### Study routine
@@ -61,7 +61,7 @@
  7) [ ] [https://coffretdebijoux.bandcamp.com/album/i-look-for-you-everywhere](https://coffretdebijoux.bandcamp.com/album/i-look-for-you-everywhere "https://coffretdebijoux.bandcamp.com/album/i-look-for-you-everywhere")
  8) [ ] asunojokei - island
  9) [x] Austere ✅ 2026-11-20
-10) [ ] woods of desolation
+10) [x] woods of desolation
 11) [ ] mesarthim
 12) [ ] Altar of Plagues - Mammal (atmoblack/post-black)
 13) [ ] Austen - Eschatological Delight (atmosludge/blackgaze) 
