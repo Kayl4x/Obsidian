@@ -1,11 +1,10 @@
 # overview
-## **Monthly** ~ November
-#### ==Theme==: Detox
+## **Monthly** ~ December
+#### ==Theme==: Rest (seriously)
 
 ### overall goals
 - journal more  
 - finish reading **Camus**
-- Revise all subjects atleast once
 - Do atleast some physical exercise every 3 days (or more often)
 
 # general
@@ -24,32 +23,7 @@
 - [x] Edit Photos
 - [ ] Make photobook
 # <mark style="background: #FFB8EBA6;">Studying</mark>
-### Study routine
-
-1) [ ] Technology <mark style="background: #FFB8EBA6;">26/11</mark>
-- importance: 8
-- difficulty: 7
-- amount: 8
-
-2) [ ] History <mark style="background: #FFB8EBA6;">23/11</mark>
-- importance: 7
-- difficulty: 6
-- amount: 10
-
-3) [ ] Music <mark style="background: #FFB8EBA6;">25/11</mark>
-- importance: 5
-- difficulty: 5
-- amount: 7
-
-1) [ ] Visual Art <mark style="background: #FFB8EBA6;">24/11</mark>
-- importance: 3
-- difficulty: 5
-- amount: 7
-
-1) [ ] life orientation <mark style="background: #FFB8EBA6;">27/11</mark>
-- importance: 3
-- difficulty: 5
-- amount: 7
+- none, for the time being
 # <mark style="background: #FFB8EBA6;">Media to consume</mark>
 ## Music
  1) [ ] ~~crowbar~~
