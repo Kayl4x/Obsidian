@@ -129,15 +129,10 @@ project hail mary
   - Akira (dystopian)
 ## games
 - zenless zone zero
-- the lesbian space game thing ykyk
-- skyrim ig
+- solaris (lesbian space game)
 - oblivion?
 - fh6
 
 
 ----
-libre graphic desing program hat isnt gimp for gods sake
-fix rclone
-cursor blur for niri
-#FAFAED wallpaper since no one has any 
-add blur to vesktop theme or niri
+libre graphic desing program hat isnt gimp for gods sakeri
