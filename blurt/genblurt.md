@@ -612,10 +612,3 @@ to galvanise (sacrificial layer on top via dipping)
 		6) inspected
 
 --------
-https://www.evetech.co.za/msi-modern-a14-ai-f2hmg-ryzen-5-16gb-512gb/laptops-for-sale/42270
-
-https://www.evetech.co.za/lenovo-ideapad-5-2-in-1-14ahp11-16gb-512gb/laptops-for-sale/45237
-
-https://www.evetech.co.za/asus-expertbook-p1-p1503cva-16gb-512gb/laptops-for-sale/43000
-
-https://www.evetech.co.za/lenovo-ideapad-slim-5-16ahp10-16gb-1tb/laptops-for-sale/42144
