@@ -10,7 +10,7 @@
 # general
 
 ### long-term
-1) [ ] learn german to c1 level
+1) [ ] learn german or dutch to c1 level
 2) [ ] do a python project
 3) [ ] learn and play 5 blade and bath songs
 4) [ ] create a logical argument for atheism
@@ -18,9 +18,8 @@
 6) [x] finish lastwave translation
 
 ### short-term
-- [x] Wash bag ✅ 2026-10-11
-- [x] Bookmark ✅ 2026-10-11
-- [x] Edit Photos
+- [ ] christmas gifts
+- [ ] terminal shortcuts
 - [ ] Make photobook
 # <mark style="background: #FFB8EBA6;">Studying</mark>
 - none, for the time being
