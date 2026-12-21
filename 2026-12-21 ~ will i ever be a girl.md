@@ -1,0 +1,3 @@
+to start, my definition for a 'girl' for this will be any person whom identifies with the label 'girl' and presents femininely. presenting femininely is not necessary truly to be a girl and it is arbitrary, but for the sake of argument i will be using this definition.
+
+even if i transition, socially and medically, adapt all my mannerisms and habits and everything to that of femininity, i will never have had the chance to experience
