@@ -11,7 +11,8 @@ to counter,
 
    b) people who would be affected by the death of a person, henceforth 'carers' will only be affected for a certain period of time. in some cases, eg a close parent-child or best-friend relationship, the carer will be affected for a long time. however, they will eventually recover and move on, as humans do with most things. only ~25% of adults experience severe grief after a death of a loved one. [1]. thus, we can conclude that suicide will likely not cause severe grief-related depression, and if so, likely not severely over a long-term.
 2) a) people suffering from chronic illness, long term mental health disorders, etc, will not be able to get better to a degree of which they will enjoy life. 
-   b) it may also _not_ get better. generally, most people do recover from depression at some point. however, many people may also develop longer term forms of depression, such as depressive disorder.
+   b) it may also _not_ get better. generally, most people do recover from depression at some point. however, many people may also develop longer term forms of depression, such as depressive disorder. overall, the most valid point in this list.
+3) failed attempts can be minimised through proper planning and the use of effective methods.
 
 
 [1]https://pmc.ncbi.nlm.nih.gov/articles/PMC7748058/
