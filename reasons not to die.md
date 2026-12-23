@@ -7,4 +7,5 @@ through my research, i have found several common reasons people state  not to di
 6) making others feel happy / improving the world
 
 to counter, 
-1) .1) pets will not have longstanding emotional trauma or complex issues due to the death of their owner or someone close to them, as they do not 
+1) .1) pets will not have longstanding emotional trauma or complex issues due to the death of their owner or someone close to them, as they do not understand the significance of the death. however, they will experience short term mental issues, such as lower mood and activity. this overall is a fairly small and negligible effect.
+   .2) people who would be affected by the death of a person, henceforth 'carers' will only be affected for a certain period of time. in some cases, eg a close parent-child or best-friend relationship, the carer will be affected for a long time. however, they will eventually recover and move on, as humans do with most things. grief 
