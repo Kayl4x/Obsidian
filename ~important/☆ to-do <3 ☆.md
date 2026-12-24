@@ -11,7 +11,7 @@
 
 ### long-term
 1) [ ] learn german or dutch to c1 level
-2) [x] do a python project
+2) [ ] do a python project
 3) [ ] learn and play 5 blade and bath songs
 4) [ ] create a logical argument for atheism
 5) [ ] research Wittgenstein
