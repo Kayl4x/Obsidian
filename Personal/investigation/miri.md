@@ -10,3 +10,4 @@ https://www.facebook.com/CCP.DLSU/
 - name matches
 - DLSU is top school
 - jcpl is used as abbr in fb
+- humour matches (sigma study+ lmao)
