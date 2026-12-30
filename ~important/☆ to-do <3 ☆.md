@@ -109,3 +109,6 @@ project hail mary
 
 ----
 libre graphic desing program hat isnt gimp for gods sakeri
+
+### buy 
+pimple  pen (esp cuticura)
