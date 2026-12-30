@@ -1,9 +1,21 @@
-##### december
+##### december -------------
 31:
+	early morning:
 	hiking: kingfisher trail
-##### january
+	--------------
+	late-night/midnight:
+	new years eve: hartenbos beach 
+	--------------
+##### january ---------------
 01
+	noon-afternoon
 	prawns/bait, boat prep
-	possible photosesh@
+	possible photosesh@island [p]
+	--------------
 02
+	morning-late afternoon
 	fishing: swartvlei
+	photos@swartvlei [p]
+	--------------
+
+
