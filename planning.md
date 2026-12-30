@@ -4,5 +4,6 @@
 ##### january
 01
 	prawns/bait, boat prep
+	possible photosesh@
 02
-	
+	fishing: swartvlei
