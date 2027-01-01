@@ -1,2 +1,0 @@
-wither - spirul
-luna - wisp

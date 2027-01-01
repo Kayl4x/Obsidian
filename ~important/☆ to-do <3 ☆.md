@@ -1,25 +1,20 @@
 # overview
-## **Monthly** ~ December
-#### ==Theme==: Rest (seriously)
+## **Monthly** ~ January
+#### ==Theme==: momentum
 
 ### overall goals
-- journal more  
-- finish reading **Camus**
-- Do atleast some physical exercise every 3 days (or more often)
+- join more stuff (chess, library and )
 
 # general
 
 ### long-term
-1) [ ] learn german or dutch to c1 level
-2) [ ] do a python project
-3) [ ] learn and play 5 blade and bath songs
-4) [ ] create a logical argument for atheism
-5) [ ] research Wittgenstein
-6) [x] finish lastwave translation
+1) [x] do a python project
+2) [ ] create a logical argument for atheism
+3) [ ] 1k Lichess elo
 
 ### short-term
-- [ ] christmas gifts
-- [ ] terminal shortcuts
+- [x] christmas gifts
+- [x] terminal shortcuts
 - [ ] Make photobook
 # <mark style="background: #FFB8EBA6;">Studying</mark>
 - none, for the time being
