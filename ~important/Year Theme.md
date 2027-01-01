@@ -1,0 +1,4 @@
+# Specialisation
+### tl;dr: more focus on certain things, little to none on others
+
+ive always been a very general and jack of all trades type of person, but i think its really hurting my future at the moment. im capable of very complex thought, but yet my knowledge is not deep on any topic. i wish to gain deeper knowledge in specific areas which are useful to me and leave others. i do not need to know geography very badly, but i do need to know biology, for example. further specialisation will allow me to have a deeper understanding of specific things in a shorter period of time. i will eventually become deeply knowledgeable in many areas, but for the short term i want to become knowledgeable in a few, rather than just-aware of many.

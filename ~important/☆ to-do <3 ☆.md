@@ -3,8 +3,10 @@
 #### ==Theme==: momentum
 
 ### overall goals
-- join more stuff (chess, library and )
-
+- join more stuff (chess, library and debate, maybe genknow)
+- improve quality of sleep
+- larger allocation of time and effort to math
+- read more
 # general
 
 ### long-term
@@ -53,6 +55,8 @@
 31) [ ] Alrakis - Alpha Eri (blackgaze with space ambient)
 32) [ ] Malikliya - _誄_
 33) [ ] So Hideous - Laurestine
+34) [ ] pay no more - public acid
+35) [ ] dirty pretty things
 
 
 ## various/unorganised
